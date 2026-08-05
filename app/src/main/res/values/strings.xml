@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR-Shop</string>
+    <string name="home_title">QR-Shop</string>
+    <string name="home_scan_button">Scan a QR code</string>
+    <string name="home_scan_history">Recent scans</string>
+    <string name="home_no_scans">No scans yet</string>
+    <string name="scanner_title">Scan QR code</string>
+    <string name="scanner_camera_permission_title">Camera permission required</string>
+    <string name="scanner_camera_permission_message">Allow camera access to scan shop QR codes.</string>
+    <string name="scanner_grant_permission">Grant camera permission</string>
+    <string name="scanner_open_settings">Open settings</string>
+    <string name="scanner_camera_error">Unable to start the camera. Please try again.</string>
+    <string name="scanner_scan_hint">Point your camera at a QR code</string>
+    <string name="scanner_last_scan">Last scan: %1$s</string>
+    <string name="scanner_back">Back</string>
+</resources>
